@@ -4,9 +4,8 @@
 
 1. [What is Open Biopipeline?](#what-is-open-biopipeline)
 2. [What is Open Biopipeline for?](#what-is-open-biopipeline-for)
-3. [What problem does Open Biopipeline solve?](#three)
-4. [What design principles underlie Open Biopipeline?](#)
-5. [How does Open Biopipeline accomplish its goals?](#)
+3. [What problem does Open Biopipeline solve?](#what-problem-does-open-biopipeline-solve)
+4. [What design principles underlie Open Biopipeline?](#what-design-principles-underlie-open-biopipeline)
 
 # Welcome to the Open Biopipeline wiki!
 
