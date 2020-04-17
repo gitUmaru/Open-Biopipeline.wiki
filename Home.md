@@ -40,7 +40,7 @@ A quick overview of an example pipeline:
 </p>
 <p align="center"><b>Figure 1.</b> Flow chart diagram of bioinformatic pipeline, displaying flow of input/outputs</p>
 
-### What design principles underlie Open Biopipeline?
+### What Design Principles Underlie Open Biopipeline?
 Open Biopipeline works by:
 
 * Expediting biological analysis and consolidating relevant gene information to one space
@@ -49,9 +49,3 @@ Open Biopipeline works by:
 * Web scraping through KEGG and Protein Atlas 
 * Relevant clinical information as xml file
 * Storing all important input information to one single place
-
-***
-
-<p align="center"> 
-Learn more about <a href="#link">How To Use</a>
-</p>
