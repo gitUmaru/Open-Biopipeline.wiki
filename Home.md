@@ -1,4 +1,4 @@
-<p><img width="10%" height="auto" src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRzx_k6YWBN9a6OMqSEWYEGW--WXoCmpjxGM-1dpKVRDOrSAGpo&usqp=CAU">
+<p><img width="100%" height="auto" src="https://i.imgur.com/yUFCu2Y.png">
 
 ## Table of contents
 
